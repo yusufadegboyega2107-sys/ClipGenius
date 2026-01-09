@@ -1,0 +1,8 @@
+{
+  "name": "ClipGenius",
+  "description": "Transform long-form videos into viral clips using Gemini AI analysis.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
